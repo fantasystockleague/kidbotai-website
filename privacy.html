@@ -38,6 +38,10 @@ footer a{margin:0 8px}
 details{border:2px solid var(--ink);border-radius:12px;padding:10px 14px;margin:10px 0;background:#fff}
 summary{font-weight:800;cursor:pointer}
 @media(max-width:600px){nav a{margin-left:8px;font-size:14px}.brand{font-size:20px}}
+header.top{background:linear-gradient(120deg,#fb5607,#ff006e 50%,#8338ec);border:0;border-radius:0 0 26px 26px;margin:-18px -18px 0;padding:14px 18px;box-shadow:0 6px 0 rgba(29,36,51,.15)}
+header.top .brand{color:#fff}header.top .brand img{border:0;padding:3px}
+header.top nav a{color:#fff;background:rgba(255,255,255,.22);padding:5px 12px;border-radius:999px}
+h1{background:linear-gradient(90deg,#ff006e,#8338ec);-webkit-background-clip:text;background-clip:text;color:transparent}
 </style>
 </head>
 <body>
@@ -49,7 +53,7 @@ summary{font-weight:800;cursor:pointer}
 
 <div class="card">
 <h1>Privacy Policy</h1>
-<p class="small">Effective December 21, 2026. This policy covers the KidBot app for iPhone and iPad and kidbotai.com.</p>
+<p class="small">Effective December 22, 2026. This policy covers the KidBot app for iPhone, iPad and Android and kidbotai.com.</p>
 
 <p><strong>The short version:</strong> KidBot is made for children ages 4–8. Your child's drawings,
 stories, songs and voice recordings stay on your device. We have <strong>no ads, no tracking and no
@@ -69,7 +73,7 @@ You can contact us with any question about this policy or your child's informati
   <li>Badges, play-time totals, the activity list and the weekly report</li>
   <li>Kid settings and the parent PIN (stored scrambled)</li>
 </ul>
-<p>Deleting the app deletes this information. Your device's backups may keep a copy, under Apple's policies.</p>
+<p>Deleting the app deletes this information. Your device's backups may keep a copy, under Apple's or Google's policies.</p>
 
 <h2>What we collect, and why</h2>
 <table>
@@ -82,7 +86,10 @@ You can contact us with any question about this policy or your child's informati
 <tr><td>A count of AI questions: time, topic (art, nature, music, stories or crafts) and whether the safety check blocked it. <strong>Not</strong> the question itself.</td>
     <td>Created when the AI helper is used</td><td>To enforce the daily limit and show parents usage</td><td>The parent deletes the account</td></tr>
 <tr><td>KidBot Plus status: which plan, and when it renews or ends</td>
-    <td>Apple, through RevenueCat</td><td>To turn Plus features on and off</td><td>The parent deletes the account</td></tr>
+    <td>Apple or Google Play, through RevenueCat</td><td>To turn Plus features on and off</td><td>The parent deletes the account</td></tr>
+<tr><td>A reported AI answer: the answer text, its topic and the time. <strong>Not</strong> the child's question.</td>
+    <td>Created only when someone taps 🚩 <em>Not OK? Tell us</em> under an AI answer</td><td>To find and fix answers that slipped past our safety filters</td>
+    <td>90 days, or sooner if the parent deletes the account</td></tr>
 </table>
 
 <h2>The AI helper (optional, off by default)</h2>
@@ -92,15 +99,20 @@ we have verified that parent's consent, the parent has switched AI on, and the f
 the age mode (Little or Big) are sent through our server to <strong>OpenAI</strong>, which checks them for
 safety and writes a short, child-friendly answer. Before anything is sent, KidBot blocks email addresses,
 phone numbers, street addresses and links. Your child's name, drawings and voice recordings are never sent.
-<strong>We do not store your child's questions or KidBot's answers.</strong> We will only switch on
+<strong>We do not store your child's questions or KidBot's answers</strong>, with one exception: if
+someone taps 🚩 <em>Not OK? Tell us</em> under an answer, KidBot hides it and we keep that answer (never the
+question) for up to 90 days so we can improve our safety filters. We will only switch on
 the AI helper for families once OpenAI's Zero Data Retention option is active on our account, so that
 OpenAI does not keep them either. OpenAI does not use this information to train its models.</p>
-<p>Sending the question to OpenAI is needed for the AI helper to work, and it is the only purpose.
+<p>Before AI can be switched on, KidBot shows the parent what will be sent to OpenAI and asks for their
+permission. Sending the question to OpenAI is needed for the AI helper to work, and it is the only purpose.
 A parent can turn AI off at any time in the Parent Portal; everything else in KidBot keeps working.</p>
 
 <h2>Speaking instead of typing</h2>
-<p>When a child taps 🎙, Apple's speech recognition turns their voice into text. This may happen on the
-device or on Apple's servers, under <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>.
+<p>When a child taps 🎙, the device's speech recognition turns their voice into text: Apple's on iPhone and
+iPad, Google's on Android. This may happen on the device or on Apple's or Google's servers, under
+<a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a> or
+<a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.
 KidBot does not record or keep this audio. A grown-up must approve microphone use first.</p>
 
 <h2>Purchases</h2>
